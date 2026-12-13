@@ -12,10 +12,10 @@ Initially, we tested ~300 different sequence features. Many of these sequences f
 - Protein-P3F interactions predicted with [Finches](https://github.com/idptools/finches)
 
 To recreate the analysis: 
-- Run the first part of `calculating_sequence_features.ipynb` 
+- Run the first part of `calculating_sequence_features.ipynb` (using `basic_env` python environment) 
 - This will save an intermediate dataframe object
-- Run the `calculating_sparrow_sequence_features.ipynb` notebook 
-- Run the `calculating_finches_sequence_features.ipynb` notebook
+- Run the `calculating_sparrow_sequence_features.ipynb` notebook (using `sparrow` python environment) 
+- Run the `calculating_finches_sequence_features.ipynb` notebook (using `finches` python environment) 
 - Return to the `calculating_sequence_features.ipynb` notebook and generate the inputs for Nardini+ and ParSe.
 - Run Nardini+ and ParSE online
 - Finish running the `calculating_sequence_features.ipynb` notebook
